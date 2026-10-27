@@ -91,7 +91,18 @@
   Proyectos web construidos para usuarios reales, clientes y flujos de negocio concretos.
 </p>
 
+<p align="center"><sub>Las demos son públicas. El código de cada proyecto está en repositorios privados: si quieres revisarlo, <a href="mailto:rayray.vo99@gmail.com?subject=Acceso%20a%20repositorios">pide acceso</a>.</sub></p>
+
 <table>
+<tr>
+<td colspan="2" width="100%" valign="top" align="left">
+<a href="https://hamburgerrr.vercel.app/"><img src="./assets/projects/hamburgerrr-card-thumb.webp" alt="Vista previa del proyecto Hamburgerrr: hamburguesa abierta en capas con fichas de ingredientes" width="100%" /></a>
+<p><strong>Hamburgerrr</strong></p>
+<p>Sitio completo para una cadena de smash burgers: la hamburguesa de la portada se abre en capas con un clic, se personaliza en vivo y termina en un ticket de cocina. Menú, ofertas, locales, historia e imagotipo propio.</p>
+<p>HTML · CSS · JavaScript · GSAP · Cloudflare Workers · Vercel</p>
+<p><a href="https://hamburgerrr.vercel.app/">Demo en vivo ↗</a> · <a href="mailto:rayray.vo99@gmail.com?subject=Acceso%20al%20repo%20hamburgerrr">Código privado: solicitar acceso ↗</a></p>
+</td>
+</tr>
 <tr>
 <td colspan="2" width="100%" valign="top" align="left">
 <a href="https://renovables-cuba-frontend.vercel.app/"><img src="./assets/projects/renovables-cuba-cover.webp" alt="Vista previa del proyecto Renovables Cuba" width="100%" /></a>
@@ -155,7 +166,7 @@
 <p><strong>FitEcosystem</strong></p>
 <p>Plataforma de entrenamiento y nutrición: rutinas y planes generados con reglas de seguridad, progreso, catálogo de profesionales y paneles por rol. La demo corre entera en el navegador, sin servidor.</p>
 <p>Next.js · React · TypeScript · Tailwind · TanStack Query</p>
-<p><a href="https://fitecosystem-demo.vercel.app/">Demo en vivo ↗</a> · <a href="https://github.com/RayRay-v0/fitecosystem-demo">Código ↗</a></p>
+<p><a href="https://fitecosystem-demo.vercel.app/">Demo en vivo ↗</a> · <a href="mailto:rayray.vo99@gmail.com?subject=Acceso%20al%20repo%20fitecosystem-demo">Código privado: solicitar acceso ↗</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://yam-ten-liard.vercel.app/"><img src="./assets/projects/yam-card-thumb.webp?v=3" alt="Vista previa del proyecto YAM" width="100%" /></a>
