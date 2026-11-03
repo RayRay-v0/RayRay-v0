@@ -96,15 +96,6 @@
 <table>
 <tr>
 <td colspan="2" width="100%" valign="top" align="left">
-<a href="https://hamburgerrr.vercel.app/"><img src="./assets/projects/hamburgerrr-card-thumb.webp" alt="Vista previa del proyecto Hamburgerrr: hamburguesa abierta en capas con fichas de ingredientes" width="100%" /></a>
-<p><strong>Hamburgerrr</strong></p>
-<p>Sitio completo para una cadena de smash burgers: la hamburguesa de la portada se abre en capas con un clic, se personaliza en vivo y termina en un ticket de cocina. Menú, ofertas, locales, historia e imagotipo propio.</p>
-<p>HTML · CSS · JavaScript · GSAP · Cloudflare Workers · Vercel</p>
-<p><a href="https://hamburgerrr.vercel.app/">Demo en vivo ↗</a> · <a href="mailto:rayray.vo99@gmail.com?subject=Acceso%20al%20repo%20hamburgerrr">Código privado: solicitar acceso ↗</a></p>
-</td>
-</tr>
-<tr>
-<td colspan="2" width="100%" valign="top" align="left">
 <a href="https://renovables-cuba-frontend.vercel.app/"><img src="./assets/projects/renovables-cuba-cover.webp" alt="Vista previa del proyecto Renovables Cuba" width="100%" /></a>
 <p><strong>Renovables Cuba</strong></p>
 <p>Catálogo de productos solares y energía de respaldo con precios multidivisa, navegación por equipos y checkout por WhatsApp.</p>
@@ -199,6 +190,13 @@
 <p>Heladería conceptual de La Habana: cada sabor gira y tiñe la página, el cono se arma bola a bola y el pedido sale escrito por WhatsApp.</p>
 <p>JavaScript · GSAP · JSON-LD · Checkout por WhatsApp</p>
 <p><a href="https://heli-heli.vercel.app/">Demo en vivo ↗</a> · <a href="mailto:rayray.vo99@gmail.com?subject=Acceso%20al%20repo%20heli-heli">Código privado: solicitar acceso ↗</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://hamburgerrr.vercel.app/"><img src="./assets/projects/hamburgerrr-card-thumb.webp" alt="Vista previa del proyecto Hamburgerrr: hamburguesa abierta en capas con fichas de ingredientes" width="100%" /></a>
+<p><strong>Hamburgerrr</strong></p>
+<p>Sitio completo para una cadena de smash burgers: la hamburguesa de la portada se abre en capas con un clic, se personaliza en vivo y termina en un ticket de cocina. Menú, ofertas, locales, historia e imagotipo propio.</p>
+<p>HTML · CSS · JavaScript · GSAP · Cloudflare Workers · Vercel</p>
+<p><a href="https://hamburgerrr.vercel.app/">Demo en vivo ↗</a> · <a href="mailto:rayray.vo99@gmail.com?subject=Acceso%20al%20repo%20hamburgerrr">Código privado: solicitar acceso ↗</a></p>
 </td>
 </tr>
 </table>
