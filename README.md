@@ -176,6 +176,31 @@
 <p><a href="https://yam-ten-liard.vercel.app/">Demo en vivo ↗</a></p>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://salt-and-soot.vercel.app/"><img src="./assets/projects/salt-and-soot-card-thumb.webp" alt="Vista previa del proyecto Salt &amp; Soot" width="100%" /></a>
+<p><strong>Salt &amp; Soot</strong></p>
+<p>Tienda conceptual de ropa de trabajo marinera: las prendas cuelgan de lado y giran de frente al pasar por encima, con cuatro expositores y versión bilingüe.</p>
+<p>JavaScript · Canvas 2D · Python · i18n</p>
+<p><a href="https://salt-and-soot.vercel.app/">Demo en vivo ↗</a> · <a href="mailto:rayray.vo99@gmail.com?subject=Acceso%20al%20repo%20salt-and-soot">Código privado: solicitar acceso ↗</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://sumi-restaurant-navy.vercel.app/"><img src="./assets/projects/sumi-card-thumb.webp" alt="Vista previa del proyecto SUMI" width="100%" /></a>
+<p><strong>SUMI</strong></p>
+<p>Restaurante conceptual de cocina japonesa al carbón: carta plato a plato, pedido para recoger y reserva sobre un plano de mesas, en inglés y español.</p>
+<p>JavaScript · GSAP · View Transitions · i18n</p>
+<p><a href="https://sumi-restaurant-navy.vercel.app/">Demo en vivo ↗</a> · <a href="mailto:rayray.vo99@gmail.com?subject=Acceso%20al%20repo%20sumi-restaurant">Código privado: solicitar acceso ↗</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://heli-heli.vercel.app/"><img src="./assets/projects/heli-heli-card-thumb.webp" alt="Vista previa del proyecto Heli-Heli" width="100%" /></a>
+<p><strong>Heli-Heli</strong></p>
+<p>Heladería conceptual de La Habana: cada sabor gira y tiñe la página, el cono se arma bola a bola y el pedido sale escrito por WhatsApp.</p>
+<p>JavaScript · GSAP · JSON-LD · Checkout por WhatsApp</p>
+<p><a href="https://heli-heli.vercel.app/">Demo en vivo ↗</a> · <a href="mailto:rayray.vo99@gmail.com?subject=Acceso%20al%20repo%20heli-heli">Código privado: solicitar acceso ↗</a></p>
+</td>
+</tr>
 </table>
 
 ---

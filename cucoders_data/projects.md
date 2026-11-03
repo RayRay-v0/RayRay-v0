@@ -154,3 +154,63 @@ Trabajo realizado:
 - Sincronización en tiempo real entre los dos móviles y notificaciones push que nunca muestran el contenido.
 - Pausa de seguridad, exportación y borrado de cuenta reales, sin muro de pago.
 - Prueba automática que recorre el ciclo completo contra la nube real.
+
+## Hamburgerrr
+
+- Demo: https://hamburgerrr.vercel.app/
+- Tipo: web multipágina para restauración (marca conceptual)
+- Stack: HTML, CSS, JavaScript, GSAP
+
+Sitio completo para una cadena ficticia de smash burgers, con identidad de marca hecha desde cero: portada, menú, promos, locales e historia.
+
+Trabajo realizado:
+
+- Hamburguesa que se abre en capas con un clic, con fichas para cada ingrediente.
+- Personalización en vivo: los toppings se quitan o se añaden y el precio se actualiza al momento.
+- Menú con fichas de nutrición y alérgenos, y buscador de locales con mapa.
+- Sistema de logos completo (horizontal, apilado, símbolo y wordmark) y sitio estático con CSP estricta.
+
+## Salt & Soot
+
+- Demo: https://salt-and-soot.vercel.app/
+- Tipo: tienda online de moda (marca conceptual)
+- Stack: JavaScript, Canvas 2D, Python
+
+Tienda de una marca ficticia de ropa de trabajo con aire marinero, en tiradas de 300 piezas numeradas, en inglés y español.
+
+Trabajo realizado:
+
+- Expositores por categoría: perchero, tendedero, barra de colgadores y estantería.
+- Giro de cada prenda en 56 fotogramas con Canvas 2D, y cada pieza tiñe la página con su propio color.
+- Ficha de producto, bolsa y empaquetado animado.
+- Páginas en dos idiomas generadas con Python a partir de los mismos datos.
+
+## SUMI
+
+- Demo: https://sumi-restaurant-navy.vercel.app/
+- Tipo: web de restaurante con pedidos y reservas (marca conceptual)
+- Stack: JavaScript, GSAP, View Transitions
+
+Web para un restaurante ficticio de cocina japonesa al carbón en Brooklyn, en inglés y español.
+
+Trabajo realizado:
+
+- Carta que enseña un plato a la vez: gira, se inclina hacia el cursor y abre sus ingredientes.
+- Pedido para recoger y reserva sobre un plano de mesas, confirmados con un sello hanko animado.
+- Pantalla de carga que avanza con la carga real de los recursos.
+- Pedidos y reservas preparados para un endpoint de Apps Script, con modo demo local.
+
+## Heli-Heli
+
+- Demo: https://heli-heli.vercel.app/
+- Tipo: heladería con reparto a domicilio (marca conceptual)
+- Stack: JavaScript, GSAP, JSON-LD
+
+Web de una heladería ficticia de La Habana que reparte en moto y recibe los pedidos por WhatsApp.
+
+Trabajo realizado:
+
+- Cada sabor entra girando en la portada y tiñe la página con su color.
+- Constructor de conos de hasta cuatro bolas y potes de 1, 4,5 y 10 litros con precios en CUP.
+- Horario calculado con la hora de La Habana y mensaje de WhatsApp escrito a partir del pedido.
+- Prueba automática que compara precios y JSON-LD con los datos de la tienda.
