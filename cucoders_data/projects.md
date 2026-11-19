@@ -1,5 +1,41 @@
 # Proyectos
 
+Dos sitios publicados para clientes (Veriz Nails y C’VALE) y trece demos avanzadas, cuatro de ellas para marcas conceptuales creadas por DARVIA. Las demos muestran lo implementado; no acreditan resultados comerciales. Los repositorios son privados. Cada caso tiene su desglose en https://darviastudio.com/proyectos/.
+
+## C’VALE
+
+- Sitio: https://cvale-web.pages.dev/
+- Caso: https://darviastudio.com/proyectos/cvale/
+- Estado: sitio de cliente publicado (+18)
+- Stack: Astro, React, NestJS, PostgreSQL, Cloudflare Workers
+
+Tienda online de una boutique íntima en La Habana: catálogo con stock por color y talla, pedidos y encargos por WhatsApp, cuentas con favoritos y avisos de reposición, y un panel para que la dueña gestione productos y pedidos.
+
+Trabajo realizado:
+
+- Diseño, desarrollo y publicación: tienda, API y panel de gestión.
+- Precios, descuentos y stock calculados en el servidor, nunca en el navegador.
+- El pedido se guarda antes de abrir WhatsApp y el mensaje enlaza a una página con sus fotos.
+- Lo agotado se pide aparte como encargo, con aviso cuando vuelve.
+- Aviso de mayoría de edad antes de mostrar el catálogo.
+
+Cita aprobada por el cliente: «Los clientes arman el pedido en el catálogo y me llega completo por WhatsApp. Cuando cambia un precio o se acaba algo, lo edito yo misma desde el panel.»
+
+## Tienda Premium
+
+- Demo: https://e-commerce-frontend-xi-sepia.vercel.app/
+- Caso: https://darviastudio.com/proyectos/tienda-premium/
+- Estado: demo
+- Stack: Next.js 15, React 19, Redux Toolkit
+
+Tienda online con catálogo, favoritos, carrito y compra, con modo oscuro y precios en CUP.
+
+Trabajo realizado:
+
+- Arquitectura de la interfaz y publicación.
+- La forma de pago se conecta en un solo punto: cambiar de proveedor es un ajuste de configuración.
+- En la demo los pagos van en modo de pruebas; el tiempo real y el asistente son solo interfaz.
+
 ## Renovables Cuba
 
 - Demo: https://renovables-cuba-frontend.vercel.app/
@@ -83,7 +119,7 @@ Trabajo realizado:
 ## Veriz Nails
 
 - Demo: https://veriz-nails-web.vercel.app/
-- Tipo: landing de reservas / estudio de uñas
+- Tipo: landing de reservas / estudio de uñas (sitio de cliente publicado)
 - Stack: Next.js, React, TypeScript, Tailwind CSS, GSAP
 
 Web para una manicurista independiente en Centro Habana: servicios con precio y duración, galería de su trabajo real, mapa con zonas a domicilio y un mensaje de WhatsApp ya escrito para cada servicio.
@@ -126,7 +162,7 @@ Trabajo realizado:
 ## FitEcosystem
 
 - Demo: https://fitecosystem-demo.vercel.app/
-- Código: https://github.com/RayRay-v0/fitecosystem-demo
+- Código: privado, acceso a pedido (darviastudio@gmail.com)
 - Tipo: plataforma de entrenamiento y nutrición
 - Stack: Next.js, React, TypeScript, Tailwind CSS, TanStack Query
 
@@ -141,7 +177,7 @@ Trabajo realizado:
 
 ## YAM
 
-- Demo: https://yam-ten-liard.vercel.app/
+- Demo: https://yamapp.vercel.app/
 - Tipo: app privada para parejas (PWA)
 - Stack: React, Vite, TypeScript, Tailwind CSS, Supabase
 

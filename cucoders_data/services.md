@@ -1,5 +1,39 @@
 # Servicios
 
+## DARVIA: tipos de web y condiciones
+
+Trabajo desde [DARVIA](https://darviastudio.com/), estudio de diseño y desarrollo web en La Habana. Hacemos webs para negocios y mipymes en Cuba y trabajamos en remoto para empresas fuera de Cuba, en español e inglés. Trato directo con quien construye la web; al terminar se entregan el código y los accesos.
+
+Qué hacemos: landing page, web corporativa o de servicios, catálogo con pedido por WhatsApp y rediseño web.
+
+Nichos: restaurantes y gastronomía, catálogos y e-commerce para mipymes, academias y comunidades, servicios profesionales.
+
+### Web estática o multipágina: de 90 a 150 USD
+
+- De 1 a 4 páginas con tus secciones.
+- Diseño adaptado al móvil, botón de WhatsApp y formulario a tu correo.
+- Corrección de textos, SEO básico e imágenes optimizadas.
+- Sin panel de edición ni catálogo: los cambios posteriores se presupuestan aparte.
+
+### Web con backend o catálogo: de 200 a 300 USD
+
+- Hasta 6 páginas y fichas de producto.
+- Panel para editar contenido, productos, precios y stock.
+- Catálogo con pedidos por WhatsApp; cuentas, avisos o reservas según el proyecto.
+- Formación para usar el panel.
+- Sin pagos online.
+
+### Condiciones
+
+- Las dos incluyen dominio estándar, alojamiento y HTTPS el primer año; la renovación anual va aparte.
+- 2 rondas de ajustes y 30 días de corrección de errores tras publicar. Cambios nuevos y mantenimiento, aparte.
+- Entrega en hasta 1 semana.
+- Muestra inicial gratis antes del primer pago en proyectos de más de 120 USD.
+- Pago: 50 % al empezar y 50 % antes de publicar, por Zelle, USDT (QvaPay) o Transfermóvil/CUP.
+- Precios para negocios en Cuba. Para empresas fuera de Cuba, presupuesto a medida y por escrito.
+- Alcance completo: https://darviastudio.com/desarrollo-web/#paquetes
+- Contacto: darviastudio@gmail.com · WhatsApp +53 5974 3653 / +53 5974 4013
+
 ## Frontend/UI Engineering
 
 Construcción de interfaces web con React, Next.js, Vite y TypeScript. El foco no es solo que la página se vea bien, sino que sea clara, responsive, mantenible y fácil de usar.

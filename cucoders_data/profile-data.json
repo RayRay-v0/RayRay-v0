@@ -1,8 +1,8 @@
 {
-  "name": "Raykel Ray",
+  "name": "Oliver",
   "handle": "RayRay-v0",
-  "displayName": "Raykel \"RayRay\"",
-  "headline": "Frontend/UI Engineer",
+  "displayName": "Oliver \"RayRay\"",
+  "headline": "Frontend/UI Engineer en DARVIA",
   "location": {
     "city": "La Habana",
     "country": "Cuba"
@@ -11,15 +11,14 @@
     "profileUrl": "https://github.com/RayRay-v0",
     "profileReadmeUrl": "https://github.com/RayRay-v0/RayRay-v0"
   },
-  "summary": "Ingeniero en Telecomunicaciones y Electrónica enfocado en Frontend/UI Engineering. Construye interfaces web rápidas, claras y bien diseñadas con React, Next.js, TypeScript y motion cuando aporta al producto.",
+  "summary": "Ingeniero en Telecomunicaciones y Electrónica enfocado en Frontend/UI Engineering. Diseña y construye páginas web, catálogos con pedido por WhatsApp e interfaces de producto con React, Next.js, Astro y TypeScript desde el estudio DARVIA.",
   "availability": "Disponible para proyectos remotos freelance y part-time en Frontend/UI con alcance definido.",
   "focusAreas": [
+    "Webs y landing pages para negocios",
+    "Catálogos y tiendas con pedido por WhatsApp",
     "Frontend/UI Engineering",
     "Interfaces de producto",
-    "Landing pages comerciales",
-    "Portafolios",
-    "Frontends ecommerce",
-    "Experiencias web con motion",
+    "Experiencias web con motion y 3D",
     "Implementación de diseño a código"
   ],
   "principles": [
@@ -32,6 +31,7 @@
     "frontend": [
       "React",
       "Next.js",
+      "Astro",
       "Vite",
       "TypeScript",
       "TanStack Start"
@@ -60,7 +60,14 @@
     ],
     "deployment": [
       "Vercel",
-      "Netlify"
+      "Netlify",
+      "Cloudflare Pages"
+    ],
+    "backendAndData": [
+      "NestJS",
+      "PostgreSQL",
+      "Supabase",
+      "Cloudflare Workers"
     ]
   },
   "services": [
@@ -109,7 +116,9 @@
         "shadcn/ui",
         "Vite"
       ],
-      "summary": "Catálogo de soluciones solares y energía de respaldo para hogares en Cuba, con categorías, búsqueda, carrito, precios multidivisa y solicitud por WhatsApp."
+      "summary": "Catálogo de soluciones solares y energía de respaldo para hogares en Cuba, con categorías, búsqueda, carrito, precios multidivisa y solicitud por WhatsApp.",
+      "status": "demo",
+      "caseUrl": "https://darviastudio.com/proyectos/renovables/"
     },
     {
       "id": "arca-ilary",
@@ -125,7 +134,9 @@
         "i18next",
         "JSON-LD"
       ],
-      "summary": "Sitio bilingüe para catering cubano con SEO estructurado y flujo de cotización por WhatsApp."
+      "summary": "Sitio bilingüe para catering cubano con SEO estructurado y flujo de cotización por WhatsApp.",
+      "status": "demo",
+      "caseUrl": "https://darviastudio.com/proyectos/arca-ilary/"
     },
     {
       "id": "ritmo-habana",
@@ -140,7 +151,9 @@
         "shadcn/ui",
         "Embla Carousel"
       ],
-      "summary": "Landing para clases de salsa y baile popular cubano con horarios, precios, secciones responsive y contenido organizado desde datos."
+      "summary": "Landing para clases de salsa y baile popular cubano con horarios, precios, secciones responsive y contenido organizado desde datos.",
+      "status": "demo",
+      "caseUrl": "https://darviastudio.com/proyectos/ritmo-habana/"
     },
     {
       "id": "aurora",
@@ -156,7 +169,9 @@
         "Framer Motion",
         "Lenis"
       ],
-      "summary": "Sitio para restaurante con narrativa visual, scroll fluido y animaciones pensadas para acompañar la navegación."
+      "summary": "Sitio para restaurante con narrativa visual, scroll fluido y animaciones pensadas para acompañar la navegación.",
+      "status": "demo",
+      "caseUrl": "https://darviastudio.com/proyectos/aurora/"
     },
     {
       "id": "kuro-atelier",
@@ -173,40 +188,162 @@
         "React Three Fiber",
         "Framer Motion"
       ],
-      "summary": "Landing para estudio de tatuajes con estética oscura, escena 3D, portafolio visual, lightbox y contacto por WhatsApp."
+      "summary": "Landing para estudio de tatuajes con estética oscura, escena 3D, portafolio visual, lightbox y contacto por WhatsApp.",
+      "status": "demo",
+      "caseUrl": "https://darviastudio.com/proyectos/kuro-atelier/"
     },
     {
       "id": "veriz-nails",
       "name": "Veriz Nails",
       "type": "Landing de reservas / estudio de uñas",
       "demoUrl": "https://veriz-nails-web.vercel.app/",
-      "stack": ["Next.js", "React", "TypeScript", "Tailwind CSS", "GSAP"],
-      "summary": "Web para una manicurista en Centro Habana: servicios con precio y duración, galería de su trabajo, mapa de zonas a domicilio y reserva por WhatsApp con el servicio ya elegido."
+      "stack": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "GSAP"
+      ],
+      "summary": "Web para una manicurista en Centro Habana: servicios con precio y duración, galería de su trabajo, mapa de zonas a domicilio y reserva por WhatsApp con el servicio ya elegido.",
+      "status": "cliente",
+      "caseUrl": "https://darviastudio.com/proyectos/veriz-nails/"
     },
     {
       "id": "didi-amigurumis",
       "name": "DiDi",
       "type": "Tienda de artesanía / amigurumis",
       "demoUrl": "https://amigurumi-store.vercel.app/",
-      "stack": ["Vite", "TypeScript", "GSAP", "CSS"],
-      "summary": "Tienda de amigurumis hechos a mano con catálogo filtrable, páginas de producto, encargos a medida y carrito que termina en un mensaje de WhatsApp."
+      "stack": [
+        "Vite",
+        "TypeScript",
+        "GSAP",
+        "CSS"
+      ],
+      "summary": "Tienda de amigurumis hechos a mano con catálogo filtrable, páginas de producto, encargos a medida y carrito que termina en un mensaje de WhatsApp.",
+      "status": "demo",
+      "caseUrl": "https://darviastudio.com/proyectos/didi/"
     },
     {
       "id": "fitecosystem",
       "name": "FitEcosystem",
       "type": "Plataforma de entrenamiento y nutrición",
       "demoUrl": "https://fitecosystem-demo.vercel.app/",
-      "repoUrl": "https://github.com/RayRay-v0/fitecosystem-demo",
-      "stack": ["Next.js", "React", "TypeScript", "Tailwind CSS", "TanStack Query"],
-      "summary": "Plataforma de entrenamiento y nutrición con generadores de rutinas y planes, progreso, catálogo de profesionales y paneles por rol. La demo estática corre sin backend: datos reales en JSON y cambios en localStorage."
+      "stack": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "TanStack Query"
+      ],
+      "summary": "Plataforma de entrenamiento y nutrición con generadores de rutinas y planes, progreso, catálogo de profesionales y paneles por rol. La demo estática corre sin backend: datos reales en JSON y cambios en localStorage.",
+      "status": "demo",
+      "caseUrl": "https://darviastudio.com/proyectos/fitecosystem/"
     },
     {
       "id": "yam",
       "name": "YAM",
       "type": "App privada para parejas (PWA)",
-      "demoUrl": "https://yam-ten-liard.vercel.app/",
-      "stack": ["React", "Vite", "TypeScript", "Tailwind CSS", "Supabase"],
-      "summary": "Espacio privado para parejas con dinámica D/s: acuerdo con versiones y doble firma, tareas con prueba en foto, economía de puntos, recompensas y castigos, chat y una pausa de seguridad siempre gratis. PWA instalable en español e inglés, solo +18."
+      "demoUrl": "https://yamapp.vercel.app/",
+      "stack": [
+        "React",
+        "Vite",
+        "TypeScript",
+        "Tailwind CSS",
+        "Supabase"
+      ],
+      "summary": "Espacio privado para parejas con dinámica D/s: acuerdo con versiones y doble firma, tareas con prueba en foto, economía de puntos, recompensas y castigos, chat y una pausa de seguridad siempre gratis. PWA instalable en español e inglés, solo +18.",
+      "status": "demo",
+      "caseUrl": "https://darviastudio.com/proyectos/yam/"
+    },
+    {
+      "id": "cvale",
+      "name": "C’VALE",
+      "type": "Tienda online de boutique íntima (+18)",
+      "demoUrl": "https://cvale-web.pages.dev/",
+      "stack": [
+        "Astro",
+        "React",
+        "NestJS",
+        "PostgreSQL",
+        "Cloudflare Workers"
+      ],
+      "summary": "Tienda de una boutique íntima en La Habana: catálogo con stock por color y talla, pedidos y encargos por WhatsApp con el total calculado en el servidor, cuentas con favoritos y avisos de reposición, y panel para que la dueña gestione productos y pedidos.",
+      "status": "cliente",
+      "caseUrl": "https://darviastudio.com/proyectos/cvale/"
+    },
+    {
+      "id": "tienda-premium",
+      "name": "Tienda Premium",
+      "type": "Frontend de comercio electrónico",
+      "demoUrl": "https://e-commerce-frontend-xi-sepia.vercel.app/",
+      "stack": [
+        "Next.js 15",
+        "React 19",
+        "Redux Toolkit"
+      ],
+      "summary": "Tienda online con catálogo, favoritos, carrito y compra. La forma de pago se conecta en un solo punto; en la demo los pagos van en modo de pruebas y el tiempo real y el asistente son solo interfaz.",
+      "status": "demo",
+      "caseUrl": "https://darviastudio.com/proyectos/tienda-premium/"
+    },
+    {
+      "id": "hamburgerrr",
+      "name": "Hamburgerrr",
+      "type": "Web multipágina para cadena de smash burgers (marca conceptual)",
+      "demoUrl": "https://hamburgerrr.vercel.app/",
+      "stack": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "GSAP",
+        "Cloudflare Workers"
+      ],
+      "summary": "La hamburguesa de la portada se abre en capas con un clic, se personaliza en vivo y termina en un ticket de cocina. Menú, ofertas, locales, historia e imagotipo propio.",
+      "status": "marca conceptual",
+      "caseUrl": "https://darviastudio.com/proyectos/hamburgerrr/"
+    },
+    {
+      "id": "salt-and-soot",
+      "name": "Salt & Soot",
+      "type": "Tienda online de ropa de trabajo marinera (marca conceptual)",
+      "demoUrl": "https://salt-and-soot.vercel.app/",
+      "stack": [
+        "JavaScript",
+        "Canvas 2D",
+        "Python",
+        "i18n"
+      ],
+      "summary": "Las prendas cuelgan de lado y giran de frente al pasar por encima, con cuatro expositores y versión bilingüe.",
+      "status": "marca conceptual",
+      "caseUrl": "https://darviastudio.com/proyectos/salt-and-soot/"
+    },
+    {
+      "id": "sumi",
+      "name": "SUMI",
+      "type": "Restaurante japonés al carbón con pedidos y reservas (marca conceptual)",
+      "demoUrl": "https://sumi-restaurant-navy.vercel.app/",
+      "stack": [
+        "JavaScript",
+        "GSAP",
+        "View Transitions",
+        "i18n"
+      ],
+      "summary": "Carta plato a plato, pedido para recoger y reserva sobre un plano de mesas, en inglés y español.",
+      "status": "marca conceptual",
+      "caseUrl": "https://darviastudio.com/proyectos/sumi/"
+    },
+    {
+      "id": "heli-heli",
+      "name": "Heli-Heli",
+      "type": "Heladería con reparto y pedido por WhatsApp (marca conceptual)",
+      "demoUrl": "https://heli-heli.vercel.app/",
+      "stack": [
+        "JavaScript",
+        "GSAP",
+        "JSON-LD"
+      ],
+      "summary": "Cada sabor gira y tiñe la página, el cono se arma bola a bola y el pedido sale escrito por WhatsApp.",
+      "status": "marca conceptual",
+      "caseUrl": "https://darviastudio.com/proyectos/heli-heli/"
     },
     {
       "id": "portfolio-personal",
@@ -226,5 +363,77 @@
       "summary": "Sitio de presentación profesional orientado a servicios, proyectos, criterio técnico y capacidades visuales frontend."
     }
   ],
-  "updatedAt": "2026-10-01"
+  "updatedAt": "2026-11-19",
+  "contact": {
+    "email": "darviastudio@gmail.com",
+    "whatsapp": [
+      "https://wa.me/5359743653",
+      "https://wa.me/5359744013"
+    ],
+    "website": "https://darviastudio.com/",
+    "contactForm": "https://darviastudio.com/#contact"
+  },
+  "studio": {
+    "name": "DARVIA",
+    "url": "https://darviastudio.com/",
+    "description": "Estudio de diseño y desarrollo web en La Habana. Webs y catálogos con pedidos por WhatsApp para negocios y mipymes en Cuba, y trabajo en remoto para empresas fuera de Cuba, en español e inglés. Trato directo con quien construye; código y accesos al terminar.",
+    "services": [
+      "Landing page",
+      "Web corporativa o de servicios",
+      "Catálogo con pedido por WhatsApp",
+      "Rediseño web"
+    ],
+    "niches": [
+      "Restaurantes y gastronomía",
+      "Catálogos y e-commerce para mipymes",
+      "Academias y comunidades",
+      "Servicios profesionales"
+    ],
+    "packages": [
+      {
+        "id": "estatica",
+        "name": "Web estática o multipágina",
+        "priceUsd": {
+          "min": 90,
+          "max": 150
+        },
+        "includes": [
+          "De 1 a 4 páginas",
+          "Diseño adaptado al móvil, botón de WhatsApp y formulario a tu correo",
+          "Corrección de textos, SEO básico e imágenes optimizadas",
+          "Dominio estándar, alojamiento y HTTPS el primer año",
+          "2 rondas de ajustes y 30 días de corrección de errores"
+        ],
+        "notes": [
+          "Sin panel de edición ni catálogo; cambios posteriores aparte"
+        ]
+      },
+      {
+        "id": "funcional",
+        "name": "Web con backend o catálogo",
+        "priceUsd": {
+          "min": 200,
+          "max": 300
+        },
+        "includes": [
+          "Hasta 6 páginas y fichas de producto",
+          "Panel para editar contenido, productos, precios y stock",
+          "Catálogo con pedidos por WhatsApp; cuentas, avisos o reservas según el proyecto",
+          "Dominio estándar, alojamiento y HTTPS el primer año",
+          "Formación para usar el panel, 2 rondas de ajustes y 30 días de corrección de errores"
+        ],
+        "notes": [
+          "Sin pagos online"
+        ]
+      }
+    ],
+    "terms": [
+      "Precios para negocios en Cuba; para empresas fuera de Cuba, presupuesto a medida y por escrito",
+      "Entrega: hasta 1 semana",
+      "Muestra inicial gratis antes del primer pago en proyectos de más de 120 USD",
+      "Pago: 50 % al empezar y 50 % antes de publicar (Zelle, USDT/QvaPay, Transfermóvil/CUP)",
+      "Renovación anual del dominio y alojamiento aparte"
+    ],
+    "pricingUrl": "https://darviastudio.com/desarrollo-web/#paquetes"
+  }
 }
