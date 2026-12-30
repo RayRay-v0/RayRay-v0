@@ -129,7 +129,7 @@
 ## Trabajos destacados
 
 <p align="center">
-  <strong>WAPA fue mi primer gran proyecto para un cliente.</strong> Con DARVIA desarrollé dos webs para la misma marca en La Habana. Una permite consultar la carta y pedir al restaurante. La otra ayuda a elegir productos de la fábrica por formato.
+  <strong>WAPA fue mi primer gran proyecto para un cliente.</strong> Con DARVIA desarrollé dos sitios para la misma marca en La Habana, uno para el restaurante del Vedado y otro para la fábrica de alimentos de Miramar.
 </p>
 
 <p align="center">
@@ -143,14 +143,14 @@
 <td width="50%" valign="top">
 <a href="https://waparestaurant.com/"><img src="https://darviastudio.com/projects/showcase/wapa-restaurante-site-v2.webp" alt="El Wapetón junto a la carta de Wapa Restaurante en el Vedado" width="100%" /></a>
 <p><strong>Wapa Restaurante</strong> · Sitio de cliente</p>
-<p>En el Vedado, el Wapetón se arma a medida que bajas por la página. Desde la carta puedes consultar precios en CUP, llamar al local o pedir por WhatsApp.</p>
+<p>Al desplazarte ves cómo se arma el Wapetón. También puedes abrir la carta desde la portada, buscar platos, consultar precios en CUP y pedir a domicilio por teléfono o WhatsApp.</p>
 <p>React · Vite · Tailwind CSS · TypeScript</p>
 <p><a href="https://waparestaurant.com/">Sitio en vivo ↗</a> · <a href="https://darviastudio.com/proyectos/wapa-restaurante/">Caso en DARVIA ↗</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://wapaalimentos.com/"><img src="https://darviastudio.com/projects/showcase/wapa-alimentos-site.webp" alt="Corte de embutidos en la portada de WAPA Alimentos" width="100%" /></a>
 <p><strong>WAPA Alimentos</strong> · Sitio de cliente</p>
-<p>El catálogo de la fábrica reúne jamones, embutidos y pan. Puedes buscar un producto, elegir su presentación y consultar por WhatsApp. Los negocios tienen una sección propia para contactar con la fábrica.</p>
+<p>Puedes comparar jamones, embutidos y panes por formato y abrir WhatsApp con el producto y el peso elegidos. Los comercios tienen un acceso directo para consultar precios y disponibilidad al por mayor.</p>
 <p>Astro · Tailwind CSS · GSAP · TypeScript</p>
 <p><a href="https://wapaalimentos.com/">Sitio en vivo ↗</a> · <a href="https://darviastudio.com/proyectos/wapa-alimentos/">Caso en DARVIA ↗</a></p>
 </td>
