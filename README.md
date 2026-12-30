@@ -129,12 +129,32 @@
 ## Trabajos destacados
 
 <p align="center">
-  Dos sitios publicados para clientes y trece demos avanzadas, cuatro de ellas para marcas conceptuales creadas por DARVIA. Las demos muestran lo que está implementado; no acreditan resultados comerciales.
+  <strong>WAPA fue mi primer gran proyecto para un cliente.</strong> Con DARVIA desarrollé dos webs para la misma marca en La Habana. Una permite consultar la carta y pedir al restaurante. La otra ayuda a elegir productos de la fábrica por formato.
+</p>
+
+<p align="center">
+  Aquí reúno cuatro sitios publicados para clientes y trece demos, cuatro de ellas para marcas conceptuales de DARVIA. Las demos muestran funciones implementadas y no acreditan resultados comerciales.
 </p>
 
 <p align="center"><sub>El código de cada proyecto está en repositorios privados: si quieres revisarlo, <a href="mailto:darviastudio@gmail.com?subject=Acceso%20a%20repositorios">pide acceso</a>.</sub></p>
 
 <table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://waparestaurant.com/"><img src="https://darviastudio.com/projects/showcase/wapa-restaurante-site-v2.webp" alt="El Wapetón junto a la carta de Wapa Restaurante en el Vedado" width="100%" /></a>
+<p><strong>Wapa Restaurante</strong> · Sitio de cliente</p>
+<p>En el Vedado, el Wapetón se arma a medida que bajas por la página. Desde la carta puedes consultar precios en CUP, llamar al local o pedir por WhatsApp.</p>
+<p>React · Vite · Tailwind CSS · TypeScript</p>
+<p><a href="https://waparestaurant.com/">Sitio en vivo ↗</a> · <a href="https://darviastudio.com/proyectos/wapa-restaurante/">Caso en DARVIA ↗</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://wapaalimentos.com/"><img src="https://darviastudio.com/projects/showcase/wapa-alimentos-site.webp" alt="Corte de embutidos en la portada de WAPA Alimentos" width="100%" /></a>
+<p><strong>WAPA Alimentos</strong> · Sitio de cliente</p>
+<p>El catálogo de la fábrica reúne jamones, embutidos y pan. Puedes buscar un producto, elegir su presentación y consultar por WhatsApp. Los negocios tienen una sección propia para contactar con la fábrica.</p>
+<p>Astro · Tailwind CSS · GSAP · TypeScript</p>
+<p><a href="https://wapaalimentos.com/">Sitio en vivo ↗</a> · <a href="https://darviastudio.com/proyectos/wapa-alimentos/">Caso en DARVIA ↗</a></p>
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://veriz-nails-web.vercel.app/"><img src="./assets/projects/veriz-nails-card-thumb.webp?v=3" alt="Vista previa del proyecto Veriz Nails" width="100%" /></a>
